@@ -1,0 +1,20 @@
+﻿/* HW6 TaxRate
+* 
+* Your name:
+* Specify if you receive any help:
+*/
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace HW6
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+        }
+    }
+}
